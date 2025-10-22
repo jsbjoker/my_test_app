@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc98ed16ddfe4a59b8607b1c5ea7ed09, type: 3}
+  m_Name: GameAssetRoster
+  m_EditorClassIdentifier: AssetProvider::Modules.AssetProviders.DirectAssetRoster
+  _assetsPreload: 01000000
+  _assetsCategoryPreload: 
+  _assets:
+    _serializedList:
+    - Key: 1
+      Value:
+        _value: {fileID: 4293482494724422225, guid: 6475db691e27b474e9b4b861cde105fa, type: 3}
+        _category: 0
+    - Key: 2
+      Value:
+        _value: {fileID: 7429856230745554066, guid: a3a269073fe516c4296dd79eb49f512e, type: 3}
+        _category: 0
+    - Key: 0
+      Value:
+        _value: {fileID: 4876139263105755553, guid: bb9aa06f6bfbffb48929f7b272cabeab, type: 3}
+        _category: 0
+  _spritePreload: 
+  _spriteCategoryPreload: 
+  _sprites:
+    _serializedList:
+    - Key: 1
+      Value:
+        _value: {fileID: 21300000, guid: c5062d5200a6cea4b9cd54f2f005954e, type: 3}
+        _category: 0
+    - Key: 2
+      Value:
+        _value: {fileID: 21300000, guid: c8f084e8a12a73441978f23a6cf9d0a8, type: 3}
+        _category: 0
+    - Key: 3
+      Value:
+        _value: {fileID: 21300000, guid: 2e860cdc8e17a7b4a92f76ed01e603db, type: 3}
+        _category: 0

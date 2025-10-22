@@ -1,0 +1,18 @@
+{
+    "name": "DataBuilder",
+    "rootNamespace": "",
+    "references": [
+        "GUID:169321c954204e3f9c12e8f1c2e8a706",
+        "GUID:d58c417f13a739c4da1510e0d08d1846",
+        "GUID:30817c1a0e6d646d99c048fc403f5979"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

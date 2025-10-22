@@ -1,0 +1,18 @@
+{
+    "name": "AssetProvider.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:6a450c4eab7dc62429ee52cd758999d4"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
